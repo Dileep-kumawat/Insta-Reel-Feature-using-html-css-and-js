@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to right bottom, rgb(26, 26, 26), rgb(30, 30, 30), black);
+}
+
+#reels {
+    height: 100%;
+    width: 100%;
+
+    overflow: auto;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+#reels::-webkit-scrollbar {
+    display: none;
+}
+
+.reel {
+    height: 100%;
+    width: 100%;
+    padding: 2rem 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.content {
+    height: 100%;
+    width: 25%;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.content video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.bottom {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+    padding: 0 1rem;
+}
+
+.profile img {
+    height: 1.5rem;
+    width: 1.5rem;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.profile button {
+    background: transparent;
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.caption {
+    padding: 1rem;
+    background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.948));
+}
+
+.right {
+    position: absolute;
+    bottom: 15%;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 1rem;
+}
+
+.right .icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+}
+
+.right .icon i {
+    font-size: 1.7rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.love {
+    color: red;
+}
+
+@media (max-width:1200px) {
+    .content {
+        width: 40%;
+        height: 60%;
+    }
+}
+
+@media (max-width:900px) {
+    .content {
+        width: 100%;
+        height: 100%;
+        border-radius: 0px;
+    }
+    .reel{
+        padding: 0;
+    }
+}
