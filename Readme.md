@@ -9,14 +9,14 @@ Scroll-snap, autoplay videos, like/comment/share UI, follow buttons - everything
 
 👉 **Live Link:** 
 
-[]()
+[https://dileep-kumawat.github.io/Insta-Reel-Feature-using-html-css-and-js/](https://dileep-kumawat.github.io/Insta-Reel-Feature-using-html-css-and-js/)
 
 ---
 
 ## 🎥 Demo Video
 
 
-[click to watch]()
+[click to watch](https://youtu.be/xkCU6FeCr0Q)
 
 ---
 
@@ -100,7 +100,7 @@ This allows you to easily add more reels by just extending the array.
 1. Download or clone the repository
 
    ```bash
-   git clone 
+   git clone https://github.com/Dileep-kumawat/Insta-Reel-Feature-using-html-css-and-js.git
    ```
 2. Open `index.html` in your browser
 3. Done 🙌
